@@ -1,0 +1,94 @@
+# ============================================================
+# Anchor / Solana Verifiable Build .gitignore
+# ============================================================
+
+# -----------------------------
+# Build Artifacts
+# -----------------------------
+target/
+*.so
+*.a
+*.rlib
+*.dSYM/
+*.o
+*.d
+*.lock.json
+*.json
+
+# -----------------------------
+# Anchor Generated Files
+# -----------------------------
+.verifiable/
+.vercel/
+.anchor/
+dist/
+build/
+deploy/
+idl/
+types/
+test-ledger/
+coverage/
+
+# -----------------------------
+# IDE / Editor Files
+# -----------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.out
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# Node / JS Tools
+# -----------------------------
+node_modules/
+yarn.lock
+package-lock.json
+
+# -----------------------------
+# Environment & Credentials
+# -----------------------------
+.env
+*.env
+*.key
+*.pem
+*.cert
+*.p12
+*.keystore
+*.jks
+
+# -----------------------------
+# Rust / Cargo Misc
+# -----------------------------
+**/*.rs.bk
+**/Cargo.lock.bk
+/.cargo/
+.cargo/config.toml
+
+# -----------------------------
+# Test / Local Data
+# -----------------------------
+tests/
+scripts/
+migrations/
+*.tmp
+*.log
+tmp/
+logs/
+cache/
+__pycache__/
+pytest_cache/
+*.pytest_cache/
+
+
+# ============================================================
+# Keep only the following for verification:
+# - Anchor.toml
+# - Cargo.toml
+# - Cargo.lock
+# - programs/unruggable_vault/src/
+# - README.md
+# ============================================================
